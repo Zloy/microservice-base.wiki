@@ -6,6 +6,7 @@ Here I collect my useful links
 
 1. [Best Practices for Designing a Pragmatic RESTful API](http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api)
 1. [Nginx blog on microservices](https://www.nginx.com/blog/introduction-to-microservices/)
+1. [microservices.io](http://microservices.io/index.html)
 
 ## By themes
 
