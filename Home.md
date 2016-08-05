@@ -40,3 +40,5 @@ Here are the list of aspects from scratch
 * Scaling
 * Config management
 * backups
+
+See also [microservices related resources](https://github.com/Zloy/microservice-base/wiki/Microservices-related-resources) list
