@@ -15,7 +15,7 @@ Here I collect my useful links
 * [Nginx on service discovery](https://www.nginx.com/blog/service-discovery-in-a-microservices-architecture/)
 * [Airbnb on service discovery](http://nerds.airbnb.com/smartstack-service-discovery-cloud/), their [Synapse](https://github.com/airbnb/synapse) and [Nerve](https://github.com/airbnb/nerve)
 
-## API documenting in the wild
+### API documentation in the wild
 * [Github](http://developer.github.com/v3/gists/#list-gists)
 * [Stripe](https://stripe.com/docs/api)
 * [Activiti](http://www.activiti.org/userguide/#_rest_api)
