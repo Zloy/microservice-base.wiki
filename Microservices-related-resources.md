@@ -19,3 +19,5 @@ Here I collect my useful links
 * [Github](http://developer.github.com/v3/gists/#list-gists)
 * [Stripe](https://stripe.com/docs/api)
 * [Activiti](http://www.activiti.org/userguide/#_rest_api)
+* [Heroku HTTP API Design Guide](https://geemus.gitbooks.io/http-api-design/content/en/index.html)
+* [White House Web API Standards](https://github.com/WhiteHouse/api-standards)
